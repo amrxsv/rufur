@@ -1,0 +1,9 @@
+diff --git a/core/src/font/arabic_shaping.rs b/core/src/font/arabic_shaping.rs
+--- a/core/src/font/arabic_shaping.rs
++++ b/core/src/font/arabic_shaping.rs
+@@ -400,3 +400,4 @@
+ fn is_presentation_form(c: u32) -> bool {
+-    matches!(c, 0xFB50..=0xFDFF | 0xFE70..=0xFEFF)
++    // U+FEFF is a BOM. The last Arabic presentation form is U+FEFC.
++    matches!(c, 0xFB50..=0xFDFF | 0xFE70..=0xFEFC)
+ }
