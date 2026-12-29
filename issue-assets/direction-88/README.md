@@ -1,0 +1,11 @@
+# Rufur desktop comparisons for #88 and #82
+
+Baseline 298a90765 and candidate f999d5730. The three commits through the branch base ffc32d254 change packaging and documentation. Run at high quality in an 800 × 500 window with automatic player direction. Captures are from native Windows and x86_64 Linux under QEMU with Xvfb. Font availability differs between desktops. Compare within each pair.
+
+- Title, Poem and Credit come from [لا قيود](https://github.com/Salwan/emerge-lakoyod/tree/ca3f0332de12b46dfe4e8e31a8c4b042a04be728), built locally with Flex. The intro positions a label using TextLine.width. Inspect the left edge of the verse and the center of the title and credit. Both builds already join letters. The Linux verse is a frame of the first line fading in. Neither a game binary nor an Adobe Player reference is included.
+- Fields.swf sets dir on classic HTML paragraphs, puts a Latin name before Arabic, compares hit testing with logical indices, and walks TextBlock.createTextLine for a 54-unit string. Each direction row should report 16/16. The wrapped FTE field should report level 1 and two lines consuming 54/54 units. Automatic direction intentionally uses first-strong.
+- Faces.swf uses a GroupElement with two font families and different sizes and colors. Check the ends of the lower line against the top one. The specified width remains 680 px. The displayed width is 259 px on this Windows installation and 273 px on Linux.
+- Trail.swf and Market.swf are original playable Arabic test quizzes. Choose the left answer to score a point and advance. Trail uses FTE and Market uses a plain auto-direction TextField. On Linux the second round shows a Latin name at the start. The plain field intentionally keeps the automatic base. Only the initial Windows round is asserted.
+- These cases exercise device text. They do not establish conformance for arbitrary split runs, embedded fonts or embeddings that cross soft line breaks.
+
+The new device_font_paragraph_direction regression fails on the baseline and passes with the change. Windows passed 221 core tests and 14 font tests with 15 ignored. AVM2 prefixes textline, textblock and textfield passed 9, 7 and 8 tests respectively. No Adobe comparison or local full workspace run. AI-assisted implementation and testing with Codex.
