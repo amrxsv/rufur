@@ -1,0 +1,30 @@
+test [freetype]  fonts/device_font_glyph_fallback          ... ignored
+test [embedded]  fonts/device_font_kerning                 ... ignored
+test [freetype]  fonts/device_font_kerning                 ... ignored
+test [!embedded] fonts/device_font_no_ink                  ... ignored
+test [!freetype] fonts/device_font_no_ink                  ... ignored
+test             fonts/embed_matching/fallback_preferences ... ignored
+test             fonts/embed_matching/match_style          ... ignored
+test [!]         fonts/embed_matching/no_font_found        ... ignored
+test             fonts/device_font_bidi_controls           ... ok
+test             visual/fonts/advance_u16                  ... ignored
+test             visual/fonts/device-font                  ... ignored
+test             fonts/device_font_name_case               ... ok
+test             visual/fonts/font_lookup_as3              ... ignored
+test             fonts/embed_name_font_info_priority       ... ok
+test             visual/fonts/leading_define_font          ... ignored
+test [embedded]  visual/fonts/leading_device_font          ... ignored
+test [freetype]  visual/fonts/leading_device_font          ... ignored
+test             visual/fonts/leading_embedded_font        ... ignored
+test             fonts/zz_caret_surrogate                  ... ok
+test             fonts/device_font_arabic_shaping          ... ok
+test             fonts/embedded_font_control_characters    ... ok
+test             fonts/device_font_arabic_color            ... ok
+test             fonts/device_font_list                    ... ok
+test             fonts/embedded_arabic_caret               ... ok
+test [embedded]  fonts/device_font_glyph_fallback          ... ok
+test             fonts/embed_name_lookup                   ... ok
+test             visual/fonts/glyph                        ... ok
+test             visual/fonts/duplicate_font               ... ok
+test [!]         fonts/embed_name_font_info_brute_force    ... ok
+test result: ok. 14 passed; 0 failed; 15 ignored; 0 measured; 2 filtered out; finished in 0.20s

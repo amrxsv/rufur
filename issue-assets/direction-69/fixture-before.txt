@@ -1,0 +1,28 @@
+
+running 1 test
+
+Test.abc, 850 bytes written
+test fonts/device_font_bidi_controls ... FAILED
+
+failures:
+
+---- fonts/device_font_bidi_controls ----
+assertion failed: `(ruffle_actual == flash_expected)`
+
+Diff < left / right > :
+ true 8 60
+<false
+>true
+ true true
+ true
+ true true
+ 
+
+
+
+
+failures:
+    fonts/device_font_bidi_controls
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 2 filtered out; finished in 0.77s
+
